@@ -21,6 +21,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 
 ## Ses idées
 
+- [Éducation : Lisnard veut recruter les nouveaux enseignants sous contrat plutôt que comme fonctionnaires et supprimer la carte scolaire](https://www.cafepedagogique.net/2026/12/14/david-lisnard-veut-en-finir-avec-le-statut-de-fonctionnaire-pour-les-nouveaux-enseignants/) [[A]](https://archive.ph/Zq3CO)
 - [Économie et emploi : Lisnard veut supprimer 450 000 postes publics, fusionner CDD et CDI et désindexer partiellement certaines pensions](https://www.rtl.fr/actu/politique/presidentielle-2027-secu-ouverte-au-prive-contrat-de-travail-unique-fin-de-la-carte-scolaire-quelles-sont-les-propositions-de-david-lisnard-7900706134) [[A]](https://archive.ph/xqILh)
 - [Santé : Lisnard veut mettre l’assurance maladie en concurrence avec les assureurs privés](https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580) [[A]](https://archive.ph/2kTai)
 - [Retraites : Lisnard veut imposer une capitalisation individuelle, en conservant un socle par répartition](https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793) [[A]](https://archive.ph/jzoxU)
