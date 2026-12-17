@@ -16,6 +16,9 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Lisnard rend hommage à Quentin Deranque et conteste sa qualification de néonazi](https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html) [[A]](https://archive.ph/QN46t)
   - [Des messages racistes, antisémites et néonazis sur les comptes attribués à Quentin Deranque](https://www.bfmtv.com/police-justice/vrai-faux-david-lisnard-a-denonce-une-qualification-abominable-de-cynisme-quentin-deranque-militant-tue-a-lyon-etait-il-neonazi_AN-202612140720.html) [[A]](https://archive.ph/BT5Sp)
 - [Lisnard refuse les désistements contre le RN, sans soutenir les candidats de Ciotti](https://www.sudradio.fr/politique/ma-ligne-rouge-cest-lextreme-gauche-affirme-david-lisnard-lr) [[A]](https://archive.ph/KJ7L8)
+- [Lisnard soutient Robert Ménard, condamné pour avoir refusé de marier une Française et un Algérien sous OQTF](https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html) [[A]](https://archive.ph/Aj7lZ)
+- [Présidentielle : Lisnard veut une primaire de la droite et du centre sans les macronistes](https://www.lemonde.fr/politique/article/2026/11/21/presidentielle-2027-david-lisnard-voit-dans-une-primaire-de-la-droite-et-du-centre-un-moyen-d-exclure-les-macronistes_6814071_823448.html) [[A]](https://archive.ph/luKGN)
+- [Massacre du 17 octobre 1961 : Lisnard répond « Je m’en fous, j’étais pas né »](https://www.liberation.fr/politique/non-mais-je-men-fous-madame-jetais-pas-ne-interroge-sur-le-17-octobre-1961-david-lisnard-senerve-20261020_JZNDU5EO4JAADIKLCY2RDR2H54/) [[A]](https://web.archive.org/web/20261217080940/https://www.liberation.fr/politique/non-mais-je-men-fous-madame-jetais-pas-ne-interroge-sur-le-17-octobre-1961-david-lisnard-senerve-20261020_JZNDU5EO4JAADIKLCY2RDR2H54/)
 
 ---
 
@@ -37,6 +40,8 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 
 ## En tant que maire de Cannes
 
+- [Culture : Cannes retire son aide au festival de cinéma LGBT+ In&Out](https://www.franceinfo.fr/culture/cinema/david-lisnard-retire-une-aide-de-la-ville-de-cannes-a-un-festival-de-cinema-lgbt_8321487.html) [[A]](https://archive.ph/TL6f3)
+- [Droit du travail : la société gestionnaire du Palais des Festivals condamnée pour des licenciements](https://www.lecanardenchaine.fr/social/55582-a-cannes-david-lisnard-a-deja-lance-son-festival-anti-social) [[A]](https://archive.ph/wiOlm)
 - [Covid : Lisnard fait désinfecter les rues à la Javel malgré l’avis du Haut Conseil de la santé publique](https://www.20minutes.fr/sante/2757879-20200409-coronavirus-cannes-drone-va-desinfecter-rues-ville-va-plus-loin-malgre-avis-haut-conseil-sante) [[A]](https://archive.ph/KAWSN)
 - [Services publics : 174 agents municipaux de moins à Cannes depuis 2014](https://www.sudouest.fr/politique/presidentielle-2027-quel-est-le-bilan-de-david-lisnard-a-cannes-dont-il-est-le-maire-31652333.php) [[A]](https://archive.ph/xtyBL)
 - [Surveillance : Cannes teste les caméras algorithmiques pendant le Festival](https://www.ouest-france.fr/societe/securite/des-cameras-intelligentes-pour-securiser-le-festival-de-cannes-a1cc9180-1047-11ef-993c-f37c0160a6dd) [[A]](https://archive.ph/e8Rhg)
@@ -48,6 +53,9 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 
 ## Autres
 
+- [AMF : des maires communistes dénoncent un conflit d’intérêts avec sa candidature présidentielle](https://www.humanite.fr/politique/amf/les-maires-communistes-demandent-le-retrait-de-david-lisnard-a-la-presidence-de-lamf-la-pression-saccentue-sur-le-candidat-a-lelection-presidentielle) [[A]](https://archive.ph/zl4Ua)
+- [Liberté de la presse : des médias privés d’accréditation à son meeting de Lyon](https://www.huffingtonpost.fr/le-huffpost/article/au-meeting-de-david-lisnard-on-n-etait-pas-invites-mais-on-y-est-alles-quand-meme_374223.html) [[A]](https://archive.ph/dToxA)
+- [Présidentielle : des réseaux d’influence israéliens soutiennent sa campagne, selon L’Humanité](https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-de-tel-aviv-a-paris-des-reseaux-dinfluence-israeliens-appuient-la-campagne-de-david-lisnard) [[A]](https://archive.ph/Dw8Wy)
 - [Les relais médiatiques de Lisnard et de Nouvelle Énergie, analysés par Acrimed](https://www.acrimed.org/David-Lisnard-ou-les-fantasmes-ultra-liberaux-de) [[A]](https://archive.ph/O405D)
 - [Reconquête, Ciotti, Bolloré : les liens de Lisnard avec l’extrême droite, selon Mediapart](https://www.mediapart.fr/journal/politique/201126/david-lisnard-il-se-passe-quelque-chose-avec-l-extreme-droite) [[A]](https://archive.ph/iR8Ze)
 - [Ses contacts avec Pierre-Édouard Stérin : Lisnard assure ne l’avoir rencontré qu’une fois](https://www.humanite.fr/politique/alliance-rn-les-republicains/pericles-apres-les-revelations-de-lhumanite-la-droite-esquive-et-la-gauche-sindigne) [[A]](https://archive.ph/9tXQI)
