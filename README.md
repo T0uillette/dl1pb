@@ -20,6 +20,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Lisnard soutient Robert Ménard, condamné pour avoir refusé de marier une Française et un Algérien sous OQTF](https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html) [[A]](https://archive.ph/Aj7lZ)
 - [Présidentielle : Lisnard veut une primaire de la droite et du centre sans les macronistes](https://www.lemonde.fr/politique/article/2026/11/21/presidentielle-2027-david-lisnard-voit-dans-une-primaire-de-la-droite-et-du-centre-un-moyen-d-exclure-les-macronistes_6814071_823448.html) [[A]](https://archive.ph/luKGN)
 - [Massacre du 17 octobre 1961 : Lisnard répond « Je m’en fous, j’étais pas né »](https://www.liberation.fr/politique/non-mais-je-men-fous-madame-jetais-pas-ne-interroge-sur-le-17-octobre-1961-david-lisnard-senerve-20261020_JZNDU5EO4JAADIKLCY2RDR2H54/) [[A]](https://web.archive.org/web/20261217080940/https://www.liberation.fr/politique/non-mais-je-men-fous-madame-jetais-pas-ne-interroge-sur-le-17-octobre-1961-david-lisnard-senerve-20261020_JZNDU5EO4JAADIKLCY2RDR2H54/)
+- [Europe et Ukraine : les positions fluctuantes de Lisnard en politique étrangère, selon Le Monde](https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html) [[A]](https://archive.ph/bgWGH)
 
 ---
 
@@ -37,6 +38,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Écologie et logement : Lisnard s’oppose au zéro artificialisation nette et veut permettre de louer les passoires thermiques](https://vert.eco/politique/en-meeting-a-lyon-david-lisnard-martele-son-hostilite-aux-normes-et-sattaque-a-la-protection-de-lenvironnement/) [[A]](https://archive.ph/5H4kx)
 - [Libertés publiques : son arrêté anti-burkini à Cannes invalidé par la justice](https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/la-justice-invalide-l-arrete-anti-burkini-de-cannes-1074559.html) [[A]](https://archive.ph/m3DAx)
 - [Sécurité : déjà 1 021 caméras à Cannes, Lisnard envisage l’algorithmique et les vigiles privés](https://cannes-actus.com/politique/interview-narcotrafic-vigiles-prives-protoxyde-dazote-david-lisnard-cannes-actus-face-a-linsecurite-nous-mettrons-tous-les-moyens-necessaires/) [[A]](https://archive.ph/n6iBe)
+- [Santé : Lisnard veut supprimer les agences régionales de santé et transférer leurs missions aux préfets et aux élus locaux](https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html) [[A]](https://archive.ph/DY9Xg)
 
 ---
 
@@ -50,6 +52,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Précarité : derrière les paillettes de Cannes, des sans-abri confrontés au manque d’hébergement](https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/les-gens-riches-sont-ceux-qui-donnent-le-moins-derriere-les-paillettes-du-festival-de-cannes-les-sans-abris-2971859.html) [[A]](https://archive.ph/SDvTZ)
 - [Logement social : à Cannes, Lisnard privilégie les HLM destinés aux classes moyennes, une politique critiquée par la Fondation pour le logement](https://www.huffingtonpost.fr/france/article/a-cannes-david-lisnard-privilegie-les-hlm-destines-aux-classes-moyennes-au-risque-de-contourner-l-esprit-de-la-loi_371483.html) [[A]](https://archive.ph/Xqjbb)
 - [Dette : Cannes plus endettée par habitant que Saint-Denis](https://actu.fr/ile-de-france/saint-denis_93066/bally-bagayoko-etrille-david-lisnard-sur-la-dette-de-cannes-et-de-saint-denis-que-disent-vraiment-les-chiffres_65128659.html) [[A]](https://archive.ph/2Wli0)
+- [Écologie : les héritiers et l’éditeur de Rachel Carson dénoncent une « usurpation » après l’inauguration par Lisnard d’un tunnelier à son nom](https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html) [[A]](https://archive.ph/swnKA)
 
 ---
 
