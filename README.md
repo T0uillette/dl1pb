@@ -39,6 +39,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Libertés publiques : son arrêté anti-burkini à Cannes invalidé par la justice](https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/la-justice-invalide-l-arrete-anti-burkini-de-cannes-1074559.html) [[A]](https://archive.ph/m3DAx)
 - [Sécurité : déjà 1 021 caméras à Cannes, Lisnard envisage l’algorithmique et les vigiles privés](https://cannes-actus.com/politique/interview-narcotrafic-vigiles-prives-protoxyde-dazote-david-lisnard-cannes-actus-face-a-linsecurite-nous-mettrons-tous-les-moyens-necessaires/) [[A]](https://archive.ph/n6iBe)
 - [Santé : Lisnard veut supprimer les agences régionales de santé et transférer leurs missions aux préfets et aux élus locaux](https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html) [[A]](https://archive.ph/DY9Xg)
+- [Justice : Lisnard veut permettre d’écarter l’excuse de minorité dès 13 ans pour les crimes les plus graves, une mesure à la constitutionnalité contestée](https://www.ladepeche.fr/2026/12/19/presidentielle-2027-david-lisnard-pourrait-il-vraiment-appliquer-son-programme-ultraliberal-13711667.php) [[A]](https://archive.ph/NRgJg)
 
 ---
 
@@ -64,3 +65,4 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Les relais médiatiques de Lisnard et de Nouvelle Énergie, analysés par Acrimed](https://www.acrimed.org/David-Lisnard-ou-les-fantasmes-ultra-liberaux-de) [[A]](https://archive.ph/O405D)
 - [Reconquête, Ciotti, Bolloré : les liens de Lisnard avec l’extrême droite, selon Mediapart](https://www.mediapart.fr/journal/politique/201126/david-lisnard-il-se-passe-quelque-chose-avec-l-extreme-droite) [[A]](https://archive.ph/iR8Ze)
 - [Ses contacts avec Pierre-Édouard Stérin : Lisnard assure ne l’avoir rencontré qu’une fois](https://www.humanite.fr/politique/alliance-rn-les-republicains/pericles-apres-les-revelations-de-lhumanite-la-droite-esquive-et-la-gauche-sindigne) [[A]](https://archive.ph/9tXQI)
+- [Des groupuscules d’extrême droite aux cercles libéraux : les réseaux d’Alain Madelin se reconstituent autour de Lisnard, selon Le Monde](https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-autour-du-liberal-david-lisnard-la-reconstitution-des-reseaux-madelin_6823722_823448.html) [[A]](https://archive.ph/Fdfzm)
