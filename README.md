@@ -54,6 +54,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Logement social : à Cannes, Lisnard privilégie les HLM destinés aux classes moyennes, une politique critiquée par la Fondation pour le logement](https://www.huffingtonpost.fr/france/article/a-cannes-david-lisnard-privilegie-les-hlm-destines-aux-classes-moyennes-au-risque-de-contourner-l-esprit-de-la-loi_371483.html) [[A]](https://archive.ph/Xqjbb)
 - [Dette : Cannes plus endettée par habitant que Saint-Denis](https://actu.fr/ile-de-france/saint-denis_93066/bally-bagayoko-etrille-david-lisnard-sur-la-dette-de-cannes-et-de-saint-denis-que-disent-vraiment-les-chiffres_65128659.html) [[A]](https://archive.ph/2Wli0)
 - [Écologie : les héritiers et l’éditeur de Rachel Carson dénoncent une « usurpation » après l’inauguration par Lisnard d’un tunnelier à son nom](https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html) [[A]](https://archive.ph/swnKA)
+- [Culture : à Cannes, la MJC Picaud ferme après le retrait de sa subvention par la municipalité de David Lisnard](https://www.nouvelobs.com/politique/20261221.OBS279175/a-cannes-la-fermeture-de-la-mjc-picaud-une-tache-dans-la-vitrine-municipale-de-david-lisnard.html) [[A]](https://archive.ph/Bjo4L)
 
 ---
 
