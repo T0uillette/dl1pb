@@ -21,6 +21,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Présidentielle : Lisnard veut une primaire de la droite et du centre sans les macronistes](https://www.lemonde.fr/politique/article/2026/11/21/presidentielle-2027-david-lisnard-voit-dans-une-primaire-de-la-droite-et-du-centre-un-moyen-d-exclure-les-macronistes_6814071_823448.html) [[A]](https://archive.ph/luKGN)
 - [Massacre du 17 octobre 1961 : Lisnard répond « Je m’en fous, j’étais pas né »](https://www.liberation.fr/politique/non-mais-je-men-fous-madame-jetais-pas-ne-interroge-sur-le-17-octobre-1961-david-lisnard-senerve-20261020_JZNDU5EO4JAADIKLCY2RDR2H54/) [[A]](https://web.archive.org/web/20261217080940/https://www.liberation.fr/politique/non-mais-je-men-fous-madame-jetais-pas-ne-interroge-sur-le-17-octobre-1961-david-lisnard-senerve-20261020_JZNDU5EO4JAADIKLCY2RDR2H54/)
 - [Europe et Ukraine : les positions fluctuantes de Lisnard en politique étrangère, selon Le Monde](https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html) [[A]](https://archive.ph/bgWGH)
+- [Abolition de l’esclavage : Lisnard salue le rôle des libéraux, dont certains ont aussi défendu l’indemnisation des propriétaires d’esclaves](https://www.mediapart.fr/journal/culture-et-idees/221226/abolition-de-l-esclavage-l-heritage-usurpe-de-david-lisnard) [[A]](https://archive.ph/BqwqN)
 
 ---
 
@@ -40,6 +41,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Sécurité : déjà 1 021 caméras à Cannes, Lisnard envisage l’algorithmique et les vigiles privés](https://cannes-actus.com/politique/interview-narcotrafic-vigiles-prives-protoxyde-dazote-david-lisnard-cannes-actus-face-a-linsecurite-nous-mettrons-tous-les-moyens-necessaires/) [[A]](https://archive.ph/n6iBe)
 - [Santé : Lisnard veut supprimer les agences régionales de santé et transférer leurs missions aux préfets et aux élus locaux](https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html) [[A]](https://archive.ph/DY9Xg)
 - [Justice : Lisnard veut permettre d’écarter l’excuse de minorité dès 13 ans pour les crimes les plus graves, une mesure à la constitutionnalité contestée](https://www.ladepeche.fr/2026/12/19/presidentielle-2027-david-lisnard-pourrait-il-vraiment-appliquer-son-programme-ultraliberal-13711667.php) [[A]](https://archive.ph/NRgJg)
+- [Institutions : Lisnard veut écarter le préambule de 1946 et la Charte de l’environnement du contrôle de constitutionnalité des lois](https://www.alternatives-economiques.fr/thierry-pech-sur-les-institutions-david-lisnard-est-plus-a-l-extreme-droite-que-marine-le-pen_22-12) [[A]](https://archive.ph/FaGq7)
 
 ---
 
@@ -55,6 +57,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Dette : Cannes plus endettée par habitant que Saint-Denis](https://actu.fr/ile-de-france/saint-denis_93066/bally-bagayoko-etrille-david-lisnard-sur-la-dette-de-cannes-et-de-saint-denis-que-disent-vraiment-les-chiffres_65128659.html) [[A]](https://archive.ph/2Wli0)
 - [Écologie : les héritiers et l’éditeur de Rachel Carson dénoncent une « usurpation » après l’inauguration par Lisnard d’un tunnelier à son nom](https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html) [[A]](https://archive.ph/swnKA)
 - [Culture : à Cannes, la MJC Picaud ferme après le retrait de sa subvention par la municipalité de David Lisnard](https://www.nouvelobs.com/politique/20261221.OBS279175/a-cannes-la-fermeture-de-la-mjc-picaud-une-tache-dans-la-vitrine-municipale-de-david-lisnard.html) [[A]](https://archive.ph/Bjo4L)
+- [Covid : Lisnard fait désinfecter les plages de Cannes à l’eau oxygénée pour 8 400 euros](https://www.tf1info.fr/politique/elections/presidentielle/verif-david-lisnard-a-t-il-repandu-de-l-eau-de-javel-sur-les-plages-de-cannes-pendant-la-pandemie-de-covid-2484132.html) [[A]](https://archive.ph/4N0Qt)
 
 ---
 
