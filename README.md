@@ -43,6 +43,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Justice : Lisnard veut permettre d’écarter l’excuse de minorité dès 13 ans pour les crimes les plus graves, une mesure à la constitutionnalité contestée](https://www.ladepeche.fr/2026/12/19/presidentielle-2027-david-lisnard-pourrait-il-vraiment-appliquer-son-programme-ultraliberal-13711667.php) [[A]](https://archive.ph/NRgJg)
 - [Institutions : Lisnard veut écarter le préambule de 1946 et la Charte de l’environnement du contrôle de constitutionnalité des lois](https://www.alternatives-economiques.fr/thierry-pech-sur-les-institutions-david-lisnard-est-plus-a-l-extreme-droite-que-marine-le-pen_22-12) [[A]](https://archive.ph/FaGq7)
 - [Logement social : Lisnard veut retirer leur HLM aux familles qui hébergent un délinquant](https://www.capital.fr/immobilier/oui-c-est-vrai-david-lisnard-veut-retirer-leur-hlm-aux-familles-qui-hebergent-un-delinquant-1532870) [[A : à ouvrir en texte seul]](https://web.archive.org/web/20261224080506/https://www.capital.fr/immobilier/oui-c-est-vrai-david-lisnard-veut-retirer-leur-hlm-aux-familles-qui-hebergent-un-delinquant-1532870)
+- [Éducation : Lisnard envisage de combiner sélection des élèves par les établissements et tirage au sort lorsque les demandes dépassent le nombre de places](https://www.capital.fr/economie-politique/carte-scolaire-supprimee-en-ville-tirage-au-sort-pour-les-ecoles-trop-demandees-ce-que-prevoit-david-lisnard-1532911) [[A]](https://archive.ph/QUeP0)
 
 ---
 
@@ -59,6 +60,7 @@ _Archivage : les pages web ne sont pas éternelles. Le signe [A] permet de consu
 - [Écologie : les héritiers et l’éditeur de Rachel Carson dénoncent une « usurpation » après l’inauguration par Lisnard d’un tunnelier à son nom](https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html) [[A]](https://archive.ph/swnKA)
 - [Culture : à Cannes, la MJC Picaud ferme après le retrait de sa subvention par la municipalité de David Lisnard](https://www.nouvelobs.com/politique/20261221.OBS279175/a-cannes-la-fermeture-de-la-mjc-picaud-une-tache-dans-la-vitrine-municipale-de-david-lisnard.html) [[A]](https://archive.ph/Bjo4L)
 - [Covid : Lisnard fait désinfecter les plages de Cannes à l’eau oxygénée pour 8 400 euros](https://www.tf1info.fr/politique/elections/presidentielle/verif-david-lisnard-a-t-il-repandu-de-l-eau-de-javel-sur-les-plages-de-cannes-pendant-la-pandemie-de-covid-2484132.html) [[A]](https://archive.ph/4N0Qt)
+- [À Cannes, Lisnard évoque un financement 100 % privé des réseaux de chaleur, alors que l’Ademe a engagé 29,7 M€](https://niceradio.com/news/locales/175924/cannes-chauffage-marin-bus-hydrogene-bilan-vert-ville-divise-conseil-municipal) [[A]](https://archive.ph/wudt7)
 
 ---
 
